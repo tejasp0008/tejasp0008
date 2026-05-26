@@ -24,7 +24,6 @@
 | 🔬 **DRDO Research Intern** | Built real-time environmental sound classification pipeline (CNN + LSTM) for intrusion detection — deployed for non-technical operators |
 | 🤖 **AI Evaluator @ DataAnnotation** | RLHF data collection — evaluating LLM outputs for reasoning quality and instruction following |
 | 🏆 **TATA Innovent 2025 Finalist** | Top 31 candidates nationwide |
-| 🎓 **KVPY Scholar** | AIR 1947 (SX stream), 2022 |
 | 📝 **GATE 2026 Qualified** | CS/IT stream |
 | 🎓 **NTSE Scholar** | NCERT National qualifier, 2020 |
 
@@ -94,14 +93,22 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-![Tejas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=tejasp0008&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tejasp0008&layout=compact&theme=default&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com?user=tejasp0008&theme=default&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
 </div>
+
+### At a glance
+
+![Repos](https://img.shields.io/badge/Public%20Repos-16-1D9E75?style=flat&logo=github)
+![Contributions](https://img.shields.io/badge/Contributions%20(2026)-75-378ADD?style=flat&logo=github)
+![Python](https://img.shields.io/badge/Python-Primary%20Language-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-ML%20Framework-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=flat&logo=react&logoColor=black)
 
 ---
 
